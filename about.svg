@@ -1,0 +1,173 @@
+<svg viewBox="0 0 450 370" xmlns="http://www.w3.org/2000/svg" style="border-radius:12px;width:100%;max-width:450px;background:#060c18">
+  <defs>
+    <filter id="gc"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="gp"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="deskgrad" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#0f2040"/>
+      <stop offset="100%" stop-color="#080f1e"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .glow-c { animation: pulse-cyan 2s ease-in-out infinite; }
+    .glow-p { animation: pulse-purple 2.5s ease-in-out infinite; }
+    .playhead { animation: move-playhead 3s linear infinite; }
+    .steam1 { animation: steam1 2s ease-in-out infinite; }
+    .steam2 { animation: steam2 2.5s ease-in-out infinite 0.5s; }
+    .desk-glow { animation: glow-desk 3s ease-in-out infinite; }
+    .particle1 { animation: float-p 3s ease-in-out infinite; }
+    .particle2 { animation: float-p 4s ease-in-out infinite 1s; }
+    .particle3 { animation: float-p 2.5s ease-in-out infinite 0.5s; }
+    .flicker { animation: flicker 5s ease-in-out infinite; }
+    @keyframes pulse-cyan { 0%,100%{opacity:0.5} 50%{opacity:1} }
+    @keyframes pulse-purple { 0%,100%{opacity:0.3} 50%{opacity:0.8} }
+    @keyframes move-playhead { 0%{transform:translateX(0px)} 100%{transform:translateX(60px)} }
+    @keyframes steam1 { 0%,100%{transform:translateY(0);opacity:0.4} 50%{transform:translateY(-8px);opacity:0.1} }
+    @keyframes steam2 { 0%,100%{transform:translateY(0);opacity:0.3} 50%{transform:translateY(-10px);opacity:0.05} }
+    @keyframes glow-desk { 0%,100%{opacity:0.3} 50%{opacity:0.7} }
+    @keyframes float-p { 0%,100%{transform:translateY(0);opacity:0.6} 50%{transform:translateY(-6px);opacity:0.2} }
+    @keyframes flicker { 0%,100%{opacity:1} 92%{opacity:1} 93%{opacity:0.6} 94%{opacity:1} }
+  </style>
+
+  <!-- Background -->
+  <rect width="450" height="370" fill="#060c18"/>
+  <rect width="450" height="220" fill="#07101f" opacity="0.8"/>
+  <rect y="300" width="450" height="70" fill="#050a14"/>
+  <line x1="0" y1="300" x2="450" y2="300" stroke="#0d1f38" stroke-width="1"/>
+
+  <!-- Ambient glow -->
+  <ellipse cx="225" cy="180" rx="160" ry="80" fill="#00ffff" opacity="0.03" class="glow-c"/>
+  <ellipse cx="80" cy="190" rx="90" ry="60" fill="#8b5cf6" opacity="0.05" class="glow-p"/>
+  <ellipse cx="370" cy="190" rx="90" ry="60" fill="#8b5cf6" opacity="0.05" class="glow-p"/>
+
+  <!-- LEFT SPEAKER -->
+  <rect x="22" y="195" width="32" height="52" rx="4" fill="#0a1628" stroke="#8b5cf6" stroke-width="1" filter="url(#gp)"/>
+  <circle cx="38" cy="210" r="9" fill="#0d1f38" stroke="#8b5cf6" stroke-width="0.8"/>
+  <circle cx="38" cy="210" r="5" fill="#1a2a4a"/>
+  <circle cx="38" cy="210" r="2" fill="#8b5cf6" opacity="0.8" class="glow-p"/>
+  <rect x="26" y="226" width="24" height="3" rx="1" fill="#1a2a4a"/>
+  <rect x="26" y="231" width="24" height="3" rx="1" fill="#1a2a4a"/>
+  <rect x="26" y="236" width="24" height="3" rx="1" fill="#1a2a4a"/>
+  <rect x="26" y="226" width="14" height="3" rx="1" fill="#8b5cf6" opacity="0.5" class="glow-p"/>
+
+  <!-- RIGHT SPEAKER -->
+  <rect x="396" y="195" width="32" height="52" rx="4" fill="#0a1628" stroke="#8b5cf6" stroke-width="1" filter="url(#gp)"/>
+  <circle cx="412" cy="210" r="9" fill="#0d1f38" stroke="#8b5cf6" stroke-width="0.8"/>
+  <circle cx="412" cy="210" r="5" fill="#1a2a4a"/>
+  <circle cx="412" cy="210" r="2" fill="#8b5cf6" opacity="0.8" class="glow-p"/>
+  <rect x="400" y="226" width="24" height="3" rx="1" fill="#1a2a4a"/>
+  <rect x="400" y="231" width="24" height="3" rx="1" fill="#1a2a4a"/>
+  <rect x="400" y="236" width="24" height="3" rx="1" fill="#1a2a4a"/>
+  <rect x="400" y="226" width="14" height="3" rx="1" fill="#8b5cf6" opacity="0.5" class="glow-p"/>
+
+  <!-- DESK -->
+  <rect x="18" y="247" width="414" height="16" rx="4" fill="url(#deskgrad)" stroke="#0d2040" stroke-width="1"/>
+  <rect x="18" y="247" width="414" height="2" rx="1" fill="#00ffff" opacity="0.5" filter="url(#gc)" class="desk-glow"/>
+  <rect x="45" y="263" width="14" height="55" rx="3" fill="#0a1220"/>
+  <rect x="391" y="263" width="14" height="55" rx="3" fill="#0a1220"/>
+  <rect x="59" y="295" width="332" height="6" rx="3" fill="#090f1c"/>
+
+  <!-- CHAIR -->
+  <rect x="178" y="268" width="94" height="65" rx="8" fill="#0f1d35" stroke="#1a2a4a" stroke-width="1.5"/>
+  <rect x="185" y="275" width="80" height="52" rx="5" fill="#111f38" opacity="0.6"/>
+  <line x1="225" y1="275" x2="225" y2="327" stroke="#1a3060" stroke-width="1" opacity="0.5"/>
+  <rect x="190" y="260" width="70" height="18" rx="6" fill="#0f1d35" stroke="#1a2a4a" stroke-width="1"/>
+  <ellipse cx="225" cy="333" rx="55" ry="12" fill="#0d1a2e" stroke="#1a2a4a" stroke-width="1"/>
+  <rect x="160" y="298" width="22" height="8" rx="4" fill="#0a1525"/>
+  <rect x="268" y="298" width="22" height="8" rx="4" fill="#0a1525"/>
+  <rect x="218" y="333" width="14" height="22" rx="3" fill="#080f1e"/>
+  <line x1="225" y1="355" x2="195" y2="368" stroke="#0a1525" stroke-width="5" stroke-linecap="round"/>
+  <line x1="225" y1="355" x2="255" y2="368" stroke="#0a1525" stroke-width="5" stroke-linecap="round"/>
+  <line x1="225" y1="355" x2="225" y2="370" stroke="#0a1525" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="195" cy="369" r="4" fill="#070d1a" stroke="#0f1f35" stroke-width="1"/>
+  <circle cx="255" cy="369" r="4" fill="#070d1a" stroke="#0f1f35" stroke-width="1"/>
+  <circle cx="225" cy="371" r="4" fill="#070d1a" stroke="#0f1f35" stroke-width="1"/>
+
+  <!-- LEFT MONITOR -->
+  <rect x="28" y="108" width="108" height="72" rx="6" fill="#0a1628" stroke="#8b5cf6" stroke-width="1.5" filter="url(#gp)" class="flicker"/>
+  <rect x="34" y="114" width="96" height="60" rx="3" fill="#050d1c"/>
+  <rect x="38" y="118" width="14" height="50" rx="2" fill="#1a1a2e"/>
+  <rect x="38" y="133" width="14" height="35" rx="2" fill="#ef4444" opacity="0.7"/>
+  <rect x="56" y="118" width="14" height="50" rx="2" fill="#1a1a2e"/>
+  <rect x="56" y="126" width="14" height="42" rx="2" fill="#22c55e" opacity="0.7"/>
+  <rect x="74" y="118" width="14" height="50" rx="2" fill="#1a1a2e"/>
+  <rect x="74" y="129" width="14" height="39" rx="2" fill="#3b82f6" opacity="0.7"/>
+  <path d="M38 162 Q58 138 78 148 Q95 156 120 140" stroke="#00ffff" stroke-width="1.5" fill="none" opacity="0.8" filter="url(#gc)" class="glow-c"/>
+  <rect x="77" y="180" width="10" height="16" rx="2" fill="#0a1628"/>
+  <rect x="68" y="194" width="28" height="5" rx="3" fill="#0d1f35"/>
+
+  <!-- MAIN MONITOR -->
+  <rect x="138" y="82" width="174" height="118" rx="7" fill="#0a1628" stroke="#00ffff" stroke-width="2" filter="url(#gc)" class="flicker"/>
+  <rect x="145" y="89" width="160" height="102" rx="3" fill="#040c1a"/>
+  <rect x="149" y="93" width="152" height="68" rx="2" fill="#0a1530"/>
+  <ellipse cx="225" cy="138" rx="12" ry="15" fill="#0d1f38"/>
+  <circle cx="225" cy="122" r="7" fill="#1a2a4a"/>
+  <rect x="210" y="127" width="30" height="20" rx="2" fill="#00ffff" opacity="0.15"/>
+  <polygon points="220,118 220,132 232,125" fill="#00ffff" opacity="0.7" class="glow-c"/>
+  <rect x="149" y="161" width="152" height="1" fill="#1a2a4a"/>
+  <rect x="149" y="161" width="80" height="1" fill="#00ffff" opacity="0.6"/>
+  <rect x="149" y="166" width="152" height="6" rx="1" fill="#0d1a2e"/>
+  <rect x="149" y="174" width="152" height="6" rx="1" fill="#0d1a2e"/>
+  <rect x="149" y="182" width="152" height="6" rx="1" fill="#0d1a2e"/>
+  <rect x="149" y="166" width="48" height="6" rx="1" fill="#00ffff" opacity="0.7"/>
+  <rect x="201" y="166" width="35" height="6" rx="1" fill="#f97316" opacity="0.6"/>
+  <rect x="240" y="166" width="30" height="6" rx="1" fill="#8b5cf6" opacity="0.7"/>
+  <rect x="157" y="174" width="65" height="6" rx="1" fill="#8b5cf6" opacity="0.6"/>
+  <rect x="226" y="174" width="45" height="6" rx="1" fill="#00ffff" opacity="0.5"/>
+  <rect x="165" y="182" width="40" height="6" rx="1" fill="#f97316" opacity="0.5"/>
+  <rect x="209" y="182" width="55" height="6" rx="1" fill="#22c55e" opacity="0.5"/>
+  <g class="playhead">
+    <line x1="185" y1="163" x2="185" y2="190" stroke="white" stroke-width="1.5" opacity="0.9"/>
+    <polygon points="182,163 188,163 185,159" fill="white" opacity="0.9"/>
+  </g>
+  <rect x="218" y="200" width="14" height="20" rx="2" fill="#0a1628"/>
+  <rect x="204" y="218" width="42" height="6" rx="3" fill="#0d1f35"/>
+
+  <!-- RIGHT MONITOR -->
+  <rect x="314" y="108" width="108" height="72" rx="6" fill="#0a1628" stroke="#8b5cf6" stroke-width="1.5" filter="url(#gp)" class="flicker"/>
+  <rect x="320" y="114" width="96" height="60" rx="3" fill="#050d1c"/>
+  <rect x="324" y="118" width="88" height="8" rx="2" fill="#0f1d35"/>
+  <rect x="324" y="128" width="88" height="8" rx="2" fill="#0f1d35"/>
+  <rect x="324" y="138" width="88" height="8" rx="2" fill="#0f1d35"/>
+  <rect x="324" y="148" width="88" height="8" rx="2" fill="#0f1d35"/>
+  <rect x="324" y="158" width="88" height="8" rx="2" fill="#0f1d35"/>
+  <rect x="324" y="118" width="50" height="8" rx="2" fill="#00ffff" opacity="0.5" class="glow-c"/>
+  <rect x="324" y="128" width="65" height="8" rx="2" fill="#8b5cf6" opacity="0.5"/>
+  <rect x="324" y="138" width="30" height="8" rx="2" fill="#f97316" opacity="0.5"/>
+  <rect x="324" y="148" width="70" height="8" rx="2" fill="#00ffff" opacity="0.4"/>
+  <rect x="324" y="158" width="45" height="8" rx="2" fill="#22c55e" opacity="0.4"/>
+  <rect x="363" y="180" width="10" height="16" rx="2" fill="#0a1628"/>
+  <rect x="354" y="194" width="28" height="5" rx="3" fill="#0d1f35"/>
+
+  <!-- KEYBOARD -->
+  <rect x="158" y="230" width="134" height="16" rx="4" fill="#0a1525" stroke="#00ffff" stroke-width="0.8" opacity="0.7"/>
+  <rect x="162" y="233" width="126" height="4" rx="1" fill="#0f1d35"/>
+  <rect x="162" y="239" width="126" height="4" rx="1" fill="#0f1d35"/>
+  <rect x="188" y="239" width="74" height="4" rx="2" fill="#00ffff" opacity="0.2" class="glow-c"/>
+
+  <!-- MOUSE -->
+  <rect x="306" y="231" width="26" height="18" rx="8" fill="#0a1525" stroke="#8b5cf6" stroke-width="0.8"/>
+  <line x1="319" y1="231" x2="319" y2="249" stroke="#8b5cf6" stroke-width="0.7" opacity="0.5"/>
+
+  <!-- COFFEE MUG -->
+  <rect x="66" y="230" width="24" height="20" rx="3" fill="#0d1525" stroke="#f97316" stroke-width="1.2"/>
+  <path d="M90 235 Q98 235 98 242 Q98 249 90 249" stroke="#f97316" stroke-width="1.2" fill="none"/>
+  <path d="M73 229 Q75 223 73 217" stroke="#aaa" stroke-width="1.2" fill="none" class="steam1"/>
+  <path d="M80 228 Q82 221 80 215" stroke="#aaa" stroke-width="1.2" fill="none" class="steam2"/>
+
+  <!-- HEADPHONES -->
+  <path d="M420 230 Q435 218 435 235 Q435 245 428 245" stroke="#00ffff" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7" filter="url(#gc)" class="glow-c"/>
+  <rect x="420" y="240" width="8" height="12" rx="3" fill="#0a1628" stroke="#00ffff" stroke-width="1"/>
+
+  <!-- NOTEPAD -->
+  <rect x="36" y="232" width="26" height="18" rx="2" fill="#f0ede8" opacity="0.9"/>
+  <line x1="39" y1="236" x2="59" y2="236" stroke="#ccc" stroke-width="0.8"/>
+  <line x1="39" y1="240" x2="59" y2="240" stroke="#ccc" stroke-width="0.8"/>
+  <line x1="39" y1="244" x2="55" y2="244" stroke="#ccc" stroke-width="0.8"/>
+
+  <!-- Floating particles -->
+  <circle cx="55" cy="65" r="2.5" fill="#00ffff" opacity="0.6" filter="url(#gc)" class="particle1"/>
+  <circle cx="395" cy="75" r="2" fill="#8b5cf6" opacity="0.7" filter="url(#gp)" class="particle2"/>
+  <circle cx="420" cy="170" r="1.5" fill="#00ffff" opacity="0.5" class="particle3"/>
+  <circle cx="30" cy="170" r="1.5" fill="#f97316" opacity="0.5" class="particle2"/>
+  <circle cx="225" cy="50" r="1.5" fill="#ffffff" opacity="0.3" class="particle1"/>
+</svg>
